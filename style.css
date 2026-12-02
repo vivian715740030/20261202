@@ -17,6 +17,7 @@ canvas {
   z-index: 2;
   width: min(250px, calc(100vw - 36px));
   box-sizing: border-box;
+  max-height: calc(100vh - 36px);
   padding: 18px;
   color: #e9f1ed;
   background: rgba(32, 48, 47, 0.92);
@@ -26,6 +27,7 @@ canvas {
   font-family: system-ui, sans-serif;
   font-size: 14px;
   pointer-events: auto;
+  overflow-y: auto;
 }
 
 .character-panel h1 {
@@ -64,6 +66,96 @@ canvas {
   border: 1px solid rgba(225, 239, 230, 0.3);
   border-radius: 8px;
   font: inherit;
+}
+
+.text-setting select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  color: #eef4ed;
+  background: rgba(15, 29, 29, 0.62);
+  border: 1px solid rgba(225, 239, 230, 0.3);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.multiplayer-panel {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(225, 239, 230, 0.2);
+}
+
+.multiplayer-panel h2 {
+  margin: 0;
+  color: #f2d47a;
+  font-size: 15px;
+}
+
+.multiplayer-panel h3 {
+  margin: 12px 0 6px;
+  color: #e9f1ed;
+  font-size: 12px;
+}
+
+.mp-status {
+  margin: 5px 0;
+  color: #b7c9c1;
+  font-size: 12px;
+}
+
+.mp-rank {
+  max-height: 84px;
+  margin: 0;
+  padding-left: 22px;
+  overflow-y: auto;
+  color: #e9f1ed;
+  font-size: 12px;
+}
+
+.mp-rank li {
+  margin: 3px 0;
+  overflow-wrap: anywhere;
+}
+
+.mp-chat-log {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 84px;
+  padding: 6px;
+  overflow-y: auto;
+  color: #e9f1ed;
+  background: rgba(15, 29, 29, 0.62);
+  border-radius: 8px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.mp-chat-form {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.mp-chat-form input {
+  min-width: 0;
+  flex: 1;
+  padding: 7px;
+  color: #eef4ed;
+  background: rgba(15, 29, 29, 0.62);
+  border: 1px solid rgba(225, 239, 230, 0.3);
+  border-radius: 7px;
+  font: inherit;
+}
+
+.mp-chat-form button {
+  padding: 6px 9px;
+  color: #243a36;
+  background: #e9c85d;
+  border: 0;
+  border-radius: 7px;
+  font: inherit;
+  cursor: pointer;
 }
 
 .text-setting input:focus {

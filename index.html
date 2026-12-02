@@ -18,7 +18,17 @@
       <h1>角色外觀</h1>
       <p class="panel-hint">設定會即時套用至玩家角色</p>
       <label class="text-setting" for="player-nickname">玩家暱稱
-        <input id="player-nickname" type="text" maxlength="18" value="小島探險家" autocomplete="nickname">
+        <input id="player-nickname" type="text" maxlength="12" value="小島探險家" autocomplete="nickname">
+      </label>
+      <label class="text-setting" for="player-role">角色編號
+        <select id="player-role">
+          <option value="0">角色 0</option>
+          <option value="1">角色 1</option>
+          <option value="2">角色 2</option>
+          <option value="3">角色 3</option>
+          <option value="4">角色 4</option>
+          <option value="5">角色 5</option>
+        </select>
       </label>
       <label class="color-setting" for="shirt-color">上衣顏色
         <input id="shirt-color" type="color" value="#3d7899">
@@ -40,7 +50,20 @@
       </label>
       <p class="panel-hint">方向鍵或點擊地面移動，進入橘圈回答數學題</p> <!-- 更新操作提示以符合數學集章玩法 -->
       <p class="panel-hint">按住左鍵拖曳可旋轉視角</p>
+      <section class="multiplayer-panel" aria-label="多人連線">
+        <h2>多人連線</h2>
+        <p id="mp-status" class="mp-status">準備連線</p>
+        <h3>排行榜</h3>
+        <ol id="mp-rank" class="mp-rank"><li>等待伺服器資料</li></ol>
+        <h3>聊天</h3>
+        <div id="mp-chat-log" class="mp-chat-log" aria-live="polite"></div>
+        <form id="mp-chat-form" class="mp-chat-form">
+          <input id="mp-chat-input" type="text" maxlength="120" placeholder="輸入訊息" aria-label="聊天訊息">
+          <button type="submit">傳送</button>
+        </form>
+      </section>
     </aside>
+    <script src="mp.js"></script>
     <script src="sketch.js"></script>
   </body>
 </html>
