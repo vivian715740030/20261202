@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>水上平台低多邊形場景</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <script src="libraries/p5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="scene.js"></script>
+  </head>
+
+  <body>
+    <aside class="character-panel" aria-label="角色外觀設定">
+      <h1>角色外觀</h1>
+      <p class="panel-hint">設定會即時套用至玩家角色</p>
+      <label class="text-setting" for="player-nickname">玩家暱稱
+        <input id="player-nickname" type="text" maxlength="18" value="小島探險家" autocomplete="nickname">
+      </label>
+      <label class="color-setting" for="shirt-color">上衣顏色
+        <input id="shirt-color" type="color" value="#3d7899">
+      </label>
+      <label class="color-setting" for="hair-color">頭髮顏色
+        <input id="hair-color" type="color" value="#48382f">
+      </label>
+      <label class="toggle-setting" for="wear-hat">
+        <input id="wear-hat" type="checkbox" checked>
+        <span>戴帽子</span>
+      </label>
+      <label class="toggle-setting" for="wear-backpack">
+        <input id="wear-backpack" type="checkbox">
+        <span>背背包</span>
+      </label>
+      <label class="toggle-setting" for="bring-pet">
+        <input id="bring-pet" type="checkbox">
+        <span>帶寵物同行</span>
+      </label>
+      <p class="panel-hint">方向鍵或點擊地面移動，進入橘圈回答數學題</p> <!-- 更新操作提示以符合數學集章玩法 -->
+      <p class="panel-hint">按住左鍵拖曳可旋轉視角</p>
+    </aside>
+    <script src="sketch.js"></script>
+  </body>
+</html>
